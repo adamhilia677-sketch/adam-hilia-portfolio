@@ -1,0 +1,2639 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam Hilia — Studio By Adam · Executive Portfolio 2026</title>
+  <meta name="description" content="Adam Hilia — Marketing Director, Paid Media & Growth Systems. Architecting full-stack revenue engines: brand strategy, high-converting ad creative, paid acquisition, autonomous B2B outreach systems, and dealer closing." />
+  <meta property="og:title" content="Adam Hilia — Studio By Adam · Executive Portfolio 2026" />
+  <meta property="og:description" content="$1.08M Wave-vo Sales · 24+ Dealers Signed · 24 Units Sold in 10 Days · 200+ Ad Creatives Shipped In-House." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #03050A;
+      --bg-elev: #080C16;
+      --surface: rgba(13, 19, 34, 0.58);
+      --surface-solid: #0B1120;
+      --border: rgba(255, 255, 255, 0.085);
+      --border-strong: rgba(230, 194, 122, 0.32);
+      --text: #F4F7FC;
+      --text-dim: #9AA6BC;
+      --text-muted: #65728A;
+      --gold: #E6C27A;
+      --gold-bright: #F7DFA4;
+      --cyan: #38BDF8;
+      --emerald: #34D399;
+      --violet: #A78BFA;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 12px;
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --shadow-card: 0 24px 64px -20px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    ::selection { background: rgba(230, 194, 122, 0.28); color: #fff; }
+
+    /* Ambient Background Layers */
+    .bg-mesh {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      pointer-events: none;
+      background:
+        radial-gradient(60% 45% at 15% 10%, rgba(230, 194, 122, 0.11), transparent 65%),
+        radial-gradient(50% 42% at 85% 18%, rgba(56, 189, 248, 0.11), transparent 65%),
+        radial-gradient(45% 40% at 72% 82%, rgba(52, 211, 153, 0.07), transparent 65%),
+        radial-gradient(40% 35% at 20% 78%, rgba(167, 139, 250, 0.06), transparent 65%);
+      filter: blur(8px);
+      animation: meshDrift 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes meshDrift {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.06) translate3d(-1.5%, 1.5%, 0); }
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(ellipse 80% 65% at 50% 25%, #000 35%, transparent 90%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 65% at 50% 25%, #000 35%, transparent 90%);
+    }
+
+    .bg-noise {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.035;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Scroll Progress Bar */
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--cyan), var(--emerald));
+      z-index: 200;
+      box-shadow: 0 0 12px rgba(230, 194, 122, 0.65);
+      transition: width 0.08s linear;
+    }
+
+    /* Layout Helpers */
+    .container {
+      width: min(1240px, 92vw);
+      margin: 0 auto;
+    }
+
+    section {
+      position: relative;
+      padding: 112px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .eyebrow.cyan { color: var(--cyan); }
+    .eyebrow.cyan::before { background: linear-gradient(90deg, var(--cyan), transparent); }
+    .eyebrow.emerald { color: var(--emerald); }
+    .eyebrow.emerald::before { background: linear-gradient(90deg, var(--emerald), transparent); }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      letter-spacing: -0.028em;
+      line-height: 1.08;
+      color: var(--text);
+    }
+
+    .sec-title {
+      font-size: clamp(2rem, 4.2vw, 3.35rem);
+      font-weight: 600;
+      max-width: 820px;
+    }
+
+    .sec-title .grad {
+      background: linear-gradient(135deg, #FFFFFF 15%, var(--gold-bright) 58%, var(--cyan) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .sec-sub {
+      color: var(--text-dim);
+      font-size: clamp(1rem, 1.3vw, 1.12rem);
+      max-width: 680px;
+      margin-top: 16px;
+      line-height: 1.65;
+    }
+
+    .mono { font-family: var(--font-mono); }
+
+    /* Floating Glass Navbar */
+    .navbar {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 150;
+      width: min(1160px, 94vw);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px 10px 18px;
+      border-radius: 999px;
+      background: rgba(6, 10, 20, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      backdrop-filter: blur(22px) saturate(140%);
+      -webkit-backdrop-filter: blur(22px) saturate(140%);
+      box-shadow: 0 18px 48px -16px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: background 0.3s ease, border-color 0.3s ease;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 14px var(--gold), 0 0 28px rgba(230, 194, 122, 0.5);
+      animation: pulseDot 2.8s ease-in-out infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.3); opacity: 0.72; }
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--text-dim);
+      text-decoration: none;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.075);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #090C12;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      box-shadow: 0 6px 24px -6px rgba(230, 194, 122, 0.6);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 30px -6px rgba(230, 194, 122, 0.8);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Glass Spotlight Card */
+    .glass-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(230, 194, 122, 0.12), transparent 55%);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(230, 194, 122, 0.26);
+    }
+
+    .glass-card:hover::before { opacity: 1; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #080B10;
+      box-shadow: 0 12px 32px -10px rgba(230, 194, 122, 0.65);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 42px -10px rgba(230, 194, 122, 0.85);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.04);
+      border-color: rgba(255, 255, 255, 0.14);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(230, 194, 122, 0.45);
+      transform: translateY(-2px);
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1), transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .d1 { transition-delay: 0.08s; }
+    .d2 { transition-delay: 0.16s; }
+    .d3 { transition-delay: 0.24s; }
+    .d4 { transition-delay: 0.32s; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 132px 0 84px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.55;
+      z-index: 0;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .hero-meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-dim);
+    }
+
+    .pill-gold {
+      border-color: rgba(230, 194, 122, 0.36);
+      background: rgba(230, 194, 122, 0.08);
+      color: var(--gold-bright);
+    }
+
+    .pill-emerald {
+      border-color: rgba(52, 211, 153, 0.35);
+      background: rgba(52, 211, 153, 0.08);
+      color: var(--emerald);
+    }
+
+    .hero-role {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 12px;
+    }
+
+    .hero-name {
+      font-size: clamp(3.3rem, 7.2vw, 6.2rem);
+      font-weight: 700;
+      line-height: 0.96;
+      letter-spacing: -0.042em;
+      margin-bottom: 24px;
+      background: linear-gradient(165deg, #FFFFFF 22%, #E8EEF9 60%, var(--gold) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-tagline {
+      font-size: clamp(1.05rem, 1.55vw, 1.26rem);
+      color: var(--text-dim);
+      max-width: 600px;
+      line-height: 1.65;
+      margin-bottom: 34px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+
+    .hero-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .kpi-mini {
+      padding: 16px 15px;
+      border-radius: var(--radius-md);
+      background: rgba(11, 17, 32, 0.65);
+      border: 1px solid rgba(255, 255, 255, 0.085);
+      backdrop-filter: blur(12px);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .kpi-mini:hover {
+      transform: translateY(-3px);
+      border-color: rgba(230, 194, 122, 0.35);
+    }
+
+    .kpi-mini .val {
+      font-family: var(--font-display);
+      font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-mini .val.gold { color: var(--gold-bright); }
+    .kpi-mini .val.cyan { color: var(--cyan); }
+    .kpi-mini .val.emerald { color: var(--emerald); }
+
+    .kpi-mini .lbl {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text);
+      margin-top: 6px;
+    }
+
+    .kpi-mini .sub {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero Portrait Orbit */
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .portrait-stage {
+      position: relative;
+      width: min(390px, 84vw);
+      aspect-ratio: 1 / 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .orbit-ring {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .orbit-ring.r1 {
+      inset: -14px;
+      border: 1px dashed rgba(230, 194, 122, 0.28);
+      animation: spinSlow 36s linear infinite;
+    }
+
+    .orbit-ring.r2 {
+      inset: -34px;
+      border: 1px solid rgba(56, 189, 248, 0.12);
+      animation: spinSlow 52s linear infinite reverse;
+    }
+
+    .orbit-ring.r2::after {
+      content: '';
+      position: absolute;
+      top: 12%;
+      right: 12%;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 18px var(--cyan);
+    }
+
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+    .portrait-frame {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid rgba(230, 194, 122, 0.34);
+      box-shadow: 0 36px 90px -20px rgba(0, 0, 0, 0.85), 0 0 70px -20px rgba(230, 194, 122, 0.25);
+      background: #0A101E;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+      transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .portrait-frame:hover img { transform: scale(1.04); }
+
+    .portrait-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 58%, rgba(3, 5, 10, 0.88) 100%);
+      pointer-events: none;
+    }
+
+    .portrait-badge {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(6, 10, 20, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(14px);
+    }
+
+    .portrait-badge .loc {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--text);
+    }
+
+    .portrait-badge .lang {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--gold);
+      letter-spacing: 0.14em;
+    }
+
+    .floating-chip {
+      position: absolute;
+      z-index: 3;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(8, 12, 24, 0.86);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.75);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-dim);
+      animation: floatY 5.5s ease-in-out infinite;
+    }
+
+    .floating-chip strong { display: block; font-size: 12px; color: var(--text); margin-bottom: 2px; }
+    .floating-chip.c1 { top: 22px; left: -34px; }
+    .floating-chip.c2 { bottom: 92px; right: -28px; animation-delay: 1.8s; border-color: rgba(56, 189, 248, 0.35); }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-9px); }
+    }
+
+    /* Section 01 — Architecture */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 48px;
+    }
+
+    .pillar-card {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .pillar-num {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      letter-spacing: 0.16em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .pillar-tag {
+      font-size: 9.5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: rgba(230, 194, 122, 0.1);
+      color: var(--gold-bright);
+      border: 1px solid rgba(230, 194, 122, 0.28);
+      letter-spacing: 0.1em;
+    }
+
+    .pillar-tag.cyan { background: rgba(56, 189, 248, 0.1); color: var(--cyan); border-color: rgba(56, 189, 248, 0.28); }
+    .pillar-tag.emerald { background: rgba(52, 211, 153, 0.1); color: var(--emerald); border-color: rgba(52, 211, 153, 0.28); }
+    .pillar-tag.violet { background: rgba(167, 139, 250, 0.1); color: var(--violet); border-color: rgba(167, 139, 250, 0.28); }
+
+    .pillar-card h3 {
+      font-size: 1.32rem;
+      margin-bottom: 18px;
+    }
+
+    .pillar-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 13.5px;
+      color: var(--text-dim);
+      margin-top: auto;
+    }
+
+    .pillar-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+    }
+
+    .pillar-list li::before {
+      content: '▹';
+      color: var(--gold);
+      font-size: 12px;
+      margin-top: 1px;
+      flex-shrink: 0;
+    }
+
+    /* Marquee Stack Strip */
+    .stack-bar {
+      margin-top: 34px;
+      padding: 18px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      position: relative;
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 40px;
+      width: max-content;
+      animation: marquee 32s linear infinite;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .marquee-track span.sep { color: var(--gold); opacity: 0.7; }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .cert-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 22px;
+      padding: 16px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(230, 194, 122, 0.04);
+      border: 1px solid rgba(230, 194, 122, 0.18);
+    }
+
+    .cert-bar .lbl {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.18em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .cert-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 0.14em;
+      color: var(--text);
+    }
+
+    /* Section 02 — Flagship Case Study (Wave-vo) */
+    .case-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(11, 17, 32, 0.8);
+      border: 1px solid var(--border);
+      margin-top: 34px;
+    }
+
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--text-dim);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #080B10;
+      box-shadow: 0 8px 24px -8px rgba(230, 194, 122, 0.65);
+    }
+
+    .tab-panel { display: none; margin-top: 28px; animation: fadeInPanel 0.45s cubic-bezier(0.22, 1, 0.36, 1); }
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeInPanel {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .wavevo-overview {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .kpi-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    .kpi-big {
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: rgba(8, 12, 24, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .kpi-big .num {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      font-weight: 700;
+      color: var(--gold-bright);
+      line-height: 1.05;
+    }
+
+    .kpi-big .num.cyan { color: var(--cyan); }
+    .kpi-big .num.emerald { color: var(--emerald); }
+
+    .kpi-big p {
+      font-size: 13px;
+      color: var(--text-dim);
+      margin-top: 8px;
+      line-height: 1.5;
+    }
+
+    .scope-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .scope-box {
+      padding: 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .scope-box .code {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--cyan);
+      letter-spacing: 0.14em;
+      margin-bottom: 6px;
+    }
+
+    .scope-box p { font-size: 13px; color: var(--text-dim); line-height: 1.52; }
+
+    .hero-img-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(230, 194, 122, 0.25);
+      cursor: zoom-in;
+      min-height: 360px;
+    }
+
+    .hero-img-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.65s ease;
+    }
+
+    .hero-img-card:hover img { transform: scale(1.04); }
+
+    .hero-img-cap {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 20px 22px;
+      background: linear-gradient(180deg, transparent, rgba(3, 5, 10, 0.92));
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    /* 4-Channel Funnel Visual */
+    .funnel-stage {
+      display: grid;
+      grid-template-columns: 1fr auto 0.52fr auto 0.52fr;
+      gap: 16px;
+      align-items: center;
+      padding: 34px;
+    }
+
+    .channel-stack {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .channel-node {
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(56, 189, 248, 0.06);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .channel-node::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 12px var(--cyan);
+    }
+
+    .funnel-arrow {
+      font-family: var(--font-mono);
+      color: var(--gold);
+      font-size: 22px;
+      text-align: center;
+      animation: arrowPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes arrowPulse {
+      0%, 100% { opacity: 0.45; transform: translateX(0); }
+      50% { opacity: 1; transform: translateX(5px); }
+    }
+
+    .funnel-outcome {
+      padding: 28px 20px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      border: 1px solid rgba(230, 194, 122, 0.35);
+      background: linear-gradient(160deg, rgba(230, 194, 122, 0.12), rgba(11, 17, 32, 0.8));
+    }
+
+    .funnel-outcome.emerald {
+      border-color: rgba(52, 211, 153, 0.42);
+      background: linear-gradient(160deg, rgba(52, 211, 153, 0.14), rgba(11, 17, 32, 0.8));
+    }
+
+    .funnel-outcome .big {
+      font-family: var(--font-display);
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    .funnel-outcome.emerald .big { color: var(--emerald); }
+    .funnel-outcome span {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      color: var(--text-dim);
+      margin-top: 4px;
+    }
+
+    .proof-stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .stat-strip {
+      padding: 18px 20px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stat-strip strong {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      color: var(--gold-bright);
+    }
+
+    .stat-strip span {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-dim);
+      letter-spacing: 0.12em;
+      text-align: right;
+    }
+
+    /* Proof Screenshots */
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      margin-top: 22px;
+    }
+
+    .proof-shot {
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: rgba(8, 12, 24, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      cursor: zoom-in;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .proof-shot:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .proof-shot img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+      background: #0d1322;
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .proof-shot .cap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-dim);
+    }
+
+    .proof-shot .cap b { color: var(--cyan); font-weight: 600; }
+
+    .steps-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .step-card {
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--border);
+    }
+
+    .step-card .n {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--gold);
+      letter-spacing: 0.14em;
+      margin-bottom: 8px;
+    }
+
+    .step-card h4 { font-size: 1.05rem; margin-bottom: 6px; }
+    .step-card p { font-size: 13px; color: var(--text-dim); line-height: 1.5; }
+
+    .capi-callout {
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(11, 17, 32, 0.8));
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    /* Filterable Creative Gallery */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 34px 0 26px;
+    }
+
+    .filter-pills {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--text-dim);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover { color: var(--text); border-color: rgba(230, 194, 122, 0.35); }
+    .filter-btn.active {
+      background: rgba(230, 194, 122, 0.14);
+      border-color: var(--gold);
+      color: var(--gold-bright);
+    }
+
+    .creative-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .creative-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+      transform-style: preserve-3d;
+    }
+
+    .creative-card:hover {
+      border-color: rgba(230, 194, 122, 0.45);
+      box-shadow: 0 24px 60px -18px rgba(0, 0, 0, 0.85), 0 0 36px -12px rgba(230, 194, 122, 0.2);
+    }
+
+    .creative-card img {
+      width: 100%;
+      aspect-ratio: 4 / 4;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.55s ease;
+    }
+
+    .creative-card.tall img { aspect-ratio: 4 / 5; }
+    .creative-card:hover img { transform: scale(1.045); }
+
+    .creative-meta {
+      padding: 14px 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .creative-meta .tag {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .creative-meta .sub {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      margin-top: 3px;
+    }
+
+    /* Video Ads 9:16 */
+    .reels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 38px;
+    }
+
+    .reel-card {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background: #070B14;
+      cursor: zoom-in;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+    }
+
+    .reel-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(56, 189, 248, 0.5);
+    }
+
+    .reel-card img {
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      object-fit: cover;
+      display: block;
+    }
+
+    .reel-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(3, 5, 10, 0.25) 0%, transparent 45%, rgba(3, 5, 10, 0.92) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px;
+    }
+
+    .play-ring {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(6, 10, 20, 0.55);
+      backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 13px;
+      margin: auto;
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .reel-card:hover .play-ring {
+      transform: scale(1.12);
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #080B10;
+    }
+
+    .reel-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      color: var(--text);
+    }
+
+    /* GLIDE Brand Strategy */
+    .browser-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+      margin-top: 38px;
+    }
+
+    .browser-mock {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      background: #0A0F1C;
+      cursor: zoom-in;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+
+    .browser-mock:hover {
+      transform: translateY(-5px);
+      border-color: rgba(56, 189, 248, 0.42);
+    }
+
+    .browser-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background: rgba(255, 255, 255, 0.035);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+
+    .dot-r, .dot-y, .dot-g { width: 9px; height: 9px; border-radius: 50%; }
+    .dot-r { background: #ef4444; opacity: 0.7; }
+    .dot-y { background: #f59e0b; opacity: 0.7; }
+    .dot-g { background: #10b981; opacity: 0.7; }
+
+    .browser-mock img {
+      width: 100%;
+      display: block;
+    }
+
+    .trio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .trio-card { padding: 24px; }
+    .trio-card .code { font-family: var(--font-mono); font-size: 10.5px; color: var(--gold); letter-spacing: 0.14em; margin-bottom: 10px; }
+    .trio-card p { color: var(--text-dim); font-size: 14px; line-height: 1.62; }
+
+    /* Automation & Outreach Systems */
+    .systems-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 22px;
+      margin-top: 38px;
+    }
+
+    .system-card { padding: 28px; display: flex; flex-direction: column; gap: 18px; }
+
+    .crm-preview-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      cursor: zoom-in;
+    }
+
+    .crm-preview-wrap img { width: 100%; display: block; }
+
+    .pipeline-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .pipe-step {
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: rgba(8, 12, 24, 0.75);
+      border: 1px solid rgba(52, 211, 153, 0.22);
+      position: relative;
+    }
+
+    .pipe-step .code {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--emerald);
+      letter-spacing: 0.14em;
+      margin-bottom: 4px;
+    }
+
+    .pipe-step p { font-size: 13px; color: var(--text-dim); }
+
+    /* Foundations Timeline */
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 38px;
+    }
+
+    .time-card { padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+    .time-card .yr { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.16em; color: var(--cyan); }
+    .time-card h3 { font-size: 1.38rem; }
+    .time-card ul { list-style: none; display: grid; gap: 9px; font-size: 13.5px; color: var(--text-dim); }
+    .time-card ul li { display: flex; gap: 9px; }
+    .time-card ul li::before { content: '→'; color: var(--gold); flex-shrink: 0; }
+
+    .mini-stats {
+      display: flex;
+      gap: 16px;
+      margin-top: 6px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: rgba(230, 194, 122, 0.06);
+      border: 1px solid rgba(230, 194, 122, 0.2);
+    }
+
+    .mini-stats b { display: block; font-family: var(--font-display); font-size: 1.4rem; color: var(--gold-bright); line-height: 1; }
+    .mini-stats span { font-family: var(--font-mono); font-size: 9.5px; color: var(--text-muted); letter-spacing: 0.1em; }
+
+    .note-box {
+      margin-top: auto;
+      padding: 12px 14px;
+      border-radius: 10px;
+      font-size: 12px;
+      color: var(--text-dim);
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 2px solid var(--gold);
+    }
+
+    /* Closing CTA */
+    .cta-section {
+      padding: 112px 0 64px;
+    }
+
+    .cta-panel {
+      position: relative;
+      padding: 64px 56px;
+      border-radius: 32px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 48px;
+      align-items: center;
+      background:
+        radial-gradient(65% 80% at 15% 15%, rgba(230, 194, 122, 0.14), transparent 60%),
+        radial-gradient(55% 70% at 90% 90%, rgba(56, 189, 248, 0.12), transparent 60%),
+        rgba(8, 12, 24, 0.85);
+      border: 1px solid rgba(230, 194, 122, 0.28);
+      box-shadow: 0 36px 100px -24px rgba(0, 0, 0, 0.9);
+      overflow: hidden;
+    }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .contact-tile {
+      padding: 18px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .contact-tile:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      background: rgba(230, 194, 122, 0.08);
+    }
+
+    .contact-tile .k {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+    }
+
+    .contact-tile .v {
+      font-size: 13px;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .contact-tile .hint {
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      color: var(--text-muted);
+      margin-top: auto;
+    }
+
+    .cta-portrait {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 18px;
+    }
+
+    .cta-avatar {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 2px solid rgba(230, 194, 122, 0.45);
+      box-shadow: 0 0 60px -12px rgba(230, 194, 122, 0.35);
+    }
+
+    .cta-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 15%; }
+
+    footer {
+      margin-top: 56px;
+      padding: 24px 0 36px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background: rgba(3, 5, 10, 0.92);
+      backdrop-filter: blur(18px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+    }
+
+    .lightbox.open { display: flex; animation: fadeInPanel 0.25s ease; }
+
+    .lightbox-inner {
+      position: relative;
+      max-width: min(1100px, 94vw);
+      max-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .lightbox-inner img {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.9);
+      object-fit: contain;
+      background: #0a101d;
+    }
+
+    .lightbox-cap {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-dim);
+      text-align: center;
+    }
+
+    .lb-close, .lb-nav {
+      position: fixed;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #fff;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+
+    .lb-close:hover, .lb-nav:hover { background: var(--gold); color: #080B10; border-color: var(--gold); }
+    .lb-close { top: 24px; right: 24px; }
+    .lb-prev { left: 24px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 24px; top: 50%; transform: translateY(-50%); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 26px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: rgba(12, 18, 32, 0.95);
+      border: 1px solid rgba(230, 194, 122, 0.45);
+      color: var(--gold-bright);
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      opacity: 0;
+      pointer-events: none;
+      z-index: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.7);
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .hero-inner, .wavevo-overview, .systems-grid, .cta-panel { grid-template-columns: 1fr; }
+      .hero-visual { order: -1; }
+      .portrait-stage { width: min(300px, 76vw); }
+      .floating-chip { display: none; }
+      .pillars-grid, .creative-grid, .reels-grid, .steps-4, .pipeline-bar { grid-template-columns: repeat(2, 1fr); }
+      .funnel-stage { grid-template-columns: 1fr; }
+      .funnel-arrow { transform: rotate(90deg); }
+      .capi-callout, .browser-grid, .proof-grid, .trio-grid, .timeline-grid { grid-template-columns: 1fr; }
+      .contact-cards { grid-template-columns: 1fr; }
+      .cta-panel { padding: 40px 28px; }
+    }
+
+    @media (max-width: 780px) {
+      section { padding: 84px 0; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        background: rgba(6, 10, 20, 0.96);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 12px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: flex; }
+      .nav-cta { display: none; }
+      .hero-kpis, .kpi-grid-4, .proof-stats-row, .scope-grid { grid-template-columns: repeat(2, 1fr); }
+      .creative-grid, .reels-grid, .pillars-grid, .steps-4, .pipeline-bar { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-noise"></div>
+
+  <!-- Floating Glass Navigation -->
+  <nav class="navbar" aria-label="Primary Navigation">
+    <a href="#top" class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>STUDIO BY ADAM</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#wavevo">Wave-vo</a></li>
+      <li><a href="#creatives">Creatives</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#glide">GLIDE</a></li>
+      <li><a href="#systems">Systems</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Book a Call ↗</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <canvas id="hero-canvas"></canvas>
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-meta-strip reveal">
+          <span class="pill pill-gold">EDITION 2026</span>
+          <span class="pill">EXECUTIVE PORTFOLIO</span>
+          <span class="pill pill-emerald">● AVAILABLE FOR 2026</span>
+        </div>
+        <div class="hero-role reveal d1">MARKETING DIRECTOR // PAID MEDIA // GROWTH SYSTEMS</div>
+        <h1 class="hero-name reveal d1">Adam Hilia</h1>
+        <p class="hero-tagline reveal d2">
+          Architecting full-stack revenue engines—brand strategy, high-converting ad creative, paid acquisition, autonomous B2B outreach systems, and dealer closing.
+        </p>
+        <div class="hero-actions reveal d3">
+          <a href="#wavevo" class="btn btn-primary">Explore $1.08M Case Study →</a>
+          <a href="#contact" class="btn btn-ghost">Contact Adam</a>
+        </div>
+        <div class="hero-kpis reveal d4">
+          <div class="kpi-mini">
+            <div class="val gold" data-count="1.08" data-prefix="$" data-suffix="M" data-decimals="2">$1.08M</div>
+            <div class="lbl">Wave-vo Sales</div>
+            <div class="sub">818 CO · 19% Conv.</div>
+          </div>
+          <div class="kpi-mini">
+            <div class="val" data-count="24" data-suffix="+">24+</div>
+            <div class="lbl">Dealers Signed</div>
+            <div class="sub">US &amp; Canada</div>
+          </div>
+          <div class="kpi-mini">
+            <div class="val cyan" data-count="24" data-suffix=" Units">24 Units</div>
+            <div class="lbl">Sold in 10 Days</div>
+            <div class="sub">Texas Demo Funnel</div>
+          </div>
+          <div class="kpi-mini">
+            <div class="val emerald" data-count="200" data-suffix="+">200+</div>
+            <div class="lbl">Ad Creatives</div>
+            <div class="sub">Shipped In-House</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal d2">
+        <div class="portrait-stage">
+          <div class="orbit-ring r1"></div>
+          <div class="orbit-ring r2"></div>
+          <div class="floating-chip c1">
+            <strong>SELECTED WORKS</strong>
+            <span>2023 — 2026</span>
+          </div>
+          <div class="floating-chip c2">
+            <strong>CAPI + PIXEL</strong>
+            <span>4.7K EVENTS / 28D</span>
+          </div>
+          <div class="portrait-frame">
+            <img src="assets/img/adam_portrait.webp" alt="Adam Hilia — Founder, Studio By Adam" />
+            <div class="portrait-badge">
+              <span class="loc">MEKNES, MOROCCO</span>
+              <span class="lang">EN · FR · AR</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 01 · ARCHITECTURE -->
+  <section id="architecture">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">01 · ARCHITECTURE</div>
+        <h2 class="sec-title">One Operator. <span class="grad">The Complete Growth Engine.</span></h2>
+        <p class="sec-sub">
+          Instead of coordinating four disconnected freelancers, brands plug into a single system aligning strategy, high-converting creative, paid media, and automated B2B pipeline.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="glass-card pillar-card reveal d1">
+          <div class="pillar-num">
+            <span>PILLAR // 01</span>
+            <span class="pillar-tag">FRACTIONAL CMO</span>
+          </div>
+          <h3>Strategy &amp; Direction</h3>
+          <ul class="pillar-list">
+            <li>30–90 day growth roadmaps</li>
+            <li>Brand archetype &amp; positioning</li>
+            <li>Offer &amp; pricing architecture</li>
+            <li>Executive KPI dashboards</li>
+          </ul>
+        </article>
+
+        <article class="glass-card pillar-card reveal d2">
+          <div class="pillar-num">
+            <span>PILLAR // 02</span>
+            <span class="pillar-tag cyan">CONVERSION STUDIO</span>
+          </div>
+          <h3>Creative &amp; Video</h3>
+          <ul class="pillar-list">
+            <li>200+ static Meta ad creatives</li>
+            <li>UGC &amp; 3D AI Avatar Reels</li>
+            <li>SaaS &amp; brand motion design</li>
+            <li>Systematic hook &amp; angle A/B tests</li>
+          </ul>
+        </article>
+
+        <article class="glass-card pillar-card reveal d3">
+          <div class="pillar-num">
+            <span>PILLAR // 03</span>
+            <span class="pillar-tag emerald">PERFORMANCE LAB</span>
+          </div>
+          <h3>Paid Media &amp; Data</h3>
+          <ul class="pillar-list">
+            <li>Meta, TikTok &amp; Google Ads</li>
+            <li>Pixel &amp; Conversions API rebuilds</li>
+            <li>Geo-targeted test-ride funnels</li>
+            <li>Landing page &amp; checkout CRO</li>
+          </ul>
+        </article>
+
+        <article class="glass-card pillar-card reveal d4">
+          <div class="pillar-num">
+            <span>PILLAR // 04</span>
+            <span class="pillar-tag violet">OUTREACH ENGINE</span>
+          </div>
+          <h3>B2B Pipeline &amp; AI</h3>
+          <ul class="pillar-list">
+            <li>Autonomous daily lead scraping</li>
+            <li>Verified Email &amp; WhatsApp data</li>
+            <li>Balanced multi-touch follow-ups</li>
+            <li>CRM automation &amp; deal closing</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="stack-bar reveal">
+        <div class="marquee-track">
+          <span>Meta Ads Manager</span><span class="sep">✦</span>
+          <span>Conversions API</span><span class="sep">✦</span>
+          <span>Google Ads</span><span class="sep">✦</span>
+          <span>Power BI</span><span class="sep">✦</span>
+          <span>Microsoft Clarity</span><span class="sep">✦</span>
+          <span>CRM Automation</span><span class="sep">✦</span>
+          <span>AI Production</span><span class="sep">✦</span>
+          <span>Meta Ads Manager</span><span class="sep">✦</span>
+          <span>Conversions API</span><span class="sep">✦</span>
+          <span>Google Ads</span><span class="sep">✦</span>
+          <span>Power BI</span><span class="sep">✦</span>
+          <span>Microsoft Clarity</span><span class="sep">✦</span>
+          <span>CRM Automation</span><span class="sep">✦</span>
+          <span>AI Production</span><span class="sep">✦</span>
+        </div>
+      </div>
+
+      <div class="cert-bar reveal">
+        <span class="lbl">Certified</span>
+        <div class="cert-logos">
+          <span>GOOGLE</span>
+          <span>META</span>
+          <span>WHARTON</span>
+          <span>UNILEVER</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · FLAGSHIP CASE STUDY: WAVE-VO -->
+  <section id="wavevo">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">02 · FLAGSHIP CASE STUDY · WAVE-VO (APR–OCT 2026)</div>
+        <h2 class="sec-title">Scaling an Electric Watercraft Brand <span class="grad">Across North America.</span></h2>
+        <p class="sec-sub">ROLE: <span class="mono" style="color:var(--gold-bright);">MARKETING DIRECTOR</span> — End-to-end growth architecture spanning creative, Meta Ads &amp; CAPI, 4-channel dealer acquisition, and closing.</p>
+      </div>
+
+      <div class="case-tabs reveal" role="tablist" aria-label="Wave-vo Case Study Tabs">
+        <button class="tab-btn active" data-tab="overview">Overview</button>
+        <button class="tab-btn" data-tab="case01">01 · 4-Channel Engine</button>
+        <button class="tab-btn" data-tab="case02">02 · Live Meta Proof</button>
+        <button class="tab-btn" data-tab="case03">03 · Revenue &amp; CAPI</button>
+      </div>
+
+      <!-- Tab: Overview -->
+      <div class="tab-panel active" id="tab-overview">
+        <div class="wavevo-overview">
+          <div class="glass-card" style="padding:26px;">
+            <div class="kpi-grid-4">
+              <div class="kpi-big">
+                <div class="num" data-count="24" data-suffix="+">24+</div>
+                <p>Dealers &amp; distributors signed across the US &amp; Canada</p>
+              </div>
+              <div class="kpi-big">
+                <div class="num gold" data-count="1.08" data-prefix="$" data-suffix="M" data-decimals="2">$1.08M</div>
+                <p>Sales from 818 checkouts (19% conv. · $6,999/unit)</p>
+              </div>
+              <div class="kpi-big">
+                <div class="num cyan" data-count="55" data-suffix="+">55+</div>
+                <p>Qualified B2B dealer meetings booked across 4 channels</p>
+              </div>
+              <div class="kpi-big">
+                <div class="num emerald" data-count="24">24</div>
+                <p>Units sold in 10 days (2 containers) via TX test rides</p>
+              </div>
+            </div>
+
+            <div class="scope-grid">
+              <div class="scope-box">
+                <div class="code">01 // CREATIVE &amp; BRAND</div>
+                <p>Designed 200+ static ads &amp; built a unified brand kit targeting consumers, dealers &amp; rental fleets.</p>
+              </div>
+              <div class="scope-box">
+                <div class="code">02 // PAID MEDIA &amp; CAPI</div>
+                <p>Launched Meta Ads, retargeting &amp; lookalikes—and rebuilt tracking via Conversions API.</p>
+              </div>
+              <div class="scope-box">
+                <div class="code">03 // DEALER CLOSING</div>
+                <p>Led discovery calls, managed follow-ups end-to-end &amp; closed 10+ signed dealer agreements.</p>
+              </div>
+              <div class="scope-box">
+                <div class="code">04 // SOCIAL &amp; CARE</div>
+                <p>Owned content calendar and responded to every inbound B2C &amp; B2B prospect inquiry.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-img-card" data-lightbox="assets/img/wavevo_hero.webp" data-caption="Wave-vo — READY FOR THE FLEET (Commercial + Rental)">
+            <img src="assets/img/wavevo_hero.webp" alt="Wave-vo Ready For The Fleet Ad Creative" />
+            <div class="hero-img-cap">
+              <div>
+                <div class="mono" style="font-size:10px;color:var(--gold);letter-spacing:0.16em;">COMMERCIAL + RENTAL</div>
+                <div style="font-family:var(--font-display);font-size:1.35rem;font-weight:700;">READY FOR THE FLEET</div>
+              </div>
+              <span class="pill">Click to Zoom ↗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Case 01 -->
+      <div class="tab-panel" id="tab-case01">
+        <div class="glass-card funnel-stage">
+          <div class="channel-stack">
+            <div class="channel-node">Meta Ads</div>
+            <div class="channel-node">Cold Outreach</div>
+            <div class="channel-node">Sales Reps</div>
+            <div class="channel-node">Social Media</div>
+          </div>
+          <div class="funnel-arrow">→</div>
+          <div class="funnel-outcome">
+            <div class="big">55+</div>
+            <span>MEETINGS</span>
+          </div>
+          <div class="funnel-arrow">→</div>
+          <div class="funnel-outcome emerald">
+            <div class="big">24+</div>
+            <span>DEALERS</span>
+          </div>
+        </div>
+
+        <div class="proof-stats-row">
+          <div class="stat-strip">
+            <strong>1,900+</strong>
+            <span>PROSPECTS IN CRM</span>
+          </div>
+          <div class="stat-strip">
+            <strong>200+</strong>
+            <span>OUTREACH REPLIES</span>
+          </div>
+          <div class="stat-strip">
+            <strong>12+</strong>
+            <span>UNITS / INITIAL ORDER</span>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding:28px;margin-top:20px;">
+          <div class="eyebrow cyan" style="margin-bottom:10px;">WAVE-VO · CASE 01</div>
+          <h3 style="font-size:1.55rem;margin-bottom:10px;">Building a Dealer Network From 4 Channels</h3>
+          <p style="color:var(--text-dim);margin-bottom:18px;">Goal: Engineer a predictable, repeatable acquisition engine for dealers, rental operators, and distributors across the US &amp; Canada.</p>
+          <ul class="pillar-list" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;">
+            <li>Sourced &amp; organized 1,900+ prospects (dealers, rental operators, reps, distributors) in one central CRM</li>
+            <li>Executed personalized outreach with structured follow-ups via Email, LinkedIn &amp; Phone</li>
+            <li>Recruited independent sales reps who brought their own active dealer relationships</li>
+            <li>Launched Meta Ads + organic social content to generate inbound dealer call bookings</li>
+            <li>Led discovery meetings and personally closed 10+ signed dealers (12+ units per initial order)</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tab: Case 02 -->
+      <div class="tab-panel" id="tab-case02">
+        <div class="steps-4">
+          <div class="step-card">
+            <div class="n">01 // DEALER PROSPECTING</div>
+            <h4>Cold &amp; Geo-Targeted</h4>
+            <p>Cold &amp; geo-targeted Meta campaigns reaching marine dealers and lake operators.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">02 // WARM RETARGETING</div>
+            <h4>23 Dealer Leads</h4>
+            <p>Converted warm visitors into 23 qualified dealer website leads ($72.03 CPL).</p>
+          </div>
+          <div class="step-card">
+            <div class="n">03 // BOOKED SCHEDULES</div>
+            <h4>8 Calls @ $34.67</h4>
+            <p>Dealer Campaign 2 generated 8 scheduled dealer calls at just $34.67 each.</p>
+          </div>
+          <div class="step-card">
+            <div class="n">04 // CONTAINER CLOSE</div>
+            <h4>24 Units / 10 Days</h4>
+            <p>TX Ski Ranch test-ride funnel drove 35+ rides &amp; 24 units sold in 10 days.</p>
+          </div>
+        </div>
+
+        <div class="proof-grid">
+          <div class="proof-shot" data-lightbox="assets/img/proof_meta_campaigns.webp" data-caption="VERIFIED META ADS MANAGER — Dealer Camp. 2: 8 @ $34.67 · Dealer Retargeting: 23 @ $72.03 · TX Ski Ranch Test Ride: 5 @ $219.38 ($1,096.92)">
+            <img src="assets/img/proof_meta_campaigns.webp" alt="Live Meta Ads Manager Proof" />
+            <div class="cap">
+              <b>Live Meta Ads Manager</b>
+              <span>Dealer Camp. 2: 8 @ $34.67 · Retargeting: 23 @ $72.03</span>
+            </div>
+          </div>
+          <div class="proof-shot" data-lightbox="assets/img/proof_leads_redacted.webp" data-caption="Live Website Submissions (PII Redacted) — 15 TEST RIDES · 38 DEALER · 132 TOTAL · 79 Contact">
+            <img src="assets/img/proof_leads_redacted.webp" alt="Live Website Submissions Proof Redacted" />
+            <div class="cap">
+              <b>Website Submissions (PII Redacted)</b>
+              <span>15 Test Rides · 38 Dealer · 132 Total · 79 Contact</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab: Case 03 -->
+      <div class="tab-panel" id="tab-case03">
+        <div class="kpi-grid-4" style="grid-template-columns:repeat(4,1fr);">
+          <div class="kpi-big">
+            <div class="num gold">$1.08M</div>
+            <p>Revenue (~155 units × $6,999)</p>
+          </div>
+          <div class="kpi-big">
+            <div class="num emerald">19%</div>
+            <p>Checkout-to-sale conversion rate</p>
+          </div>
+          <div class="kpi-big">
+            <div class="num cyan">818</div>
+            <p>Initiated checkouts @ $3.96 each</p>
+          </div>
+          <div class="kpi-big">
+            <div class="num">$3.2K</div>
+            <p>Ad spend ($3,236.20 · 202,737 impr. · 112,012 reach)</p>
+          </div>
+        </div>
+
+        <div class="capi-callout">
+          <div>
+            <div class="mono" style="font-size:10px;color:var(--gold);letter-spacing:0.15em;margin-bottom:6px;">CHECKOUT INTENT (PIXEL)</div>
+            <p style="font-size:14px;color:var(--text-dim);">Meta reported <strong style="color:var(--text);">$7.26M</strong> as Initiate Checkout Value (cart intent). At 19% converted × $6,999/unit → <strong style="color:var(--gold-bright);">~155 sales ($1.08M)</strong>.</p>
+          </div>
+          <div>
+            <div class="mono" style="font-size:10px;color:var(--cyan);letter-spacing:0.15em;margin-bottom:6px;">PIXEL &amp; CAPI AUDIT</div>
+            <p style="font-size:14px;color:var(--text-dim);">Ads Manager was reporting only ~1/3 of actual form leads due to missing user match parameters, no shared <code style="color:var(--cyan);">event_id</code>, and duplicate pixels firing. Rebuilt the setup with Conversions API.</p>
+          </div>
+        </div>
+
+        <div class="proof-stats-row" style="grid-template-columns:repeat(2,1fr);">
+          <div class="stat-strip">
+            <strong>4.7K</strong>
+            <span>EVENTS RECEIVED (LAST 28 DAYS) VIA CAPI + PIXEL</span>
+          </div>
+          <div class="stat-strip">
+            <strong>638</strong>
+            <span>OUTREACH EMAILS · 3X W/ FOLLOW-UP</span>
+          </div>
+        </div>
+
+        <div class="proof-grid">
+          <div class="proof-shot" data-lightbox="assets/img/proof_capi_events.webp" data-caption="Conversions API + Pixel Events Proof — 4.7K events received (last 28 days)">
+            <img src="assets/img/proof_capi_events.webp" alt="Conversions API Events Proof" />
+            <div class="cap"><b>CAPI + Pixel Events</b><span>4.7K events (last 28 days)</span></div>
+          </div>
+          <div class="proof-shot" data-lightbox="assets/img/proof_pixel_audit.webp" data-caption="Pixel & CAPI Audit Diagnostics — Resolved missing match parameters & duplicate pixels">
+            <img src="assets/img/proof_pixel_audit.webp" alt="Pixel & CAPI Audit Proof" />
+            <div class="cap"><b>Pixel &amp; CAPI Audit</b><span>Match parameters &amp; event_id fixed</span></div>
+          </div>
+          <div class="proof-shot" data-lightbox="assets/img/proof_capi_checkouts.webp" data-caption="Initiated Checkouts — 818 @ $3.96 each">
+            <img src="assets/img/proof_capi_checkouts.webp" alt="Checkouts Proof" />
+            <div class="cap"><b>Checkouts</b><span>818 @ $3.96</span></div>
+          </div>
+          <div class="proof-shot" data-lightbox="assets/img/proof_outreach_stats.webp" data-caption="Outreach Volume — 638 Emails · 3x w/ Follow-Up">
+            <img src="assets/img/proof_outreach_stats.webp" alt="Outreach Stats Proof" />
+            <div class="cap"><b>Outreach Volume</b><span>638 emails · 3x w/ follow-up</span></div>
+          </div>
+        </div>
+        <div class="proof-shot" style="margin-top:16px;" data-lightbox="assets/img/proof_capi_spend.webp" data-caption="Ad Spend Proof — $3,236.20 · 202,737 impressions · 112,012 reach">
+          <img src="assets/img/proof_capi_spend.webp" alt="Ad Spend Proof" />
+          <div class="cap"><b>Ad Spend &amp; Reach</b><span>$3,236.20 · 202,737 impr. · 112,012 reach</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATIVE GALLERY & A/B LAB -->
+  <section id="creatives">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">WAVE-VO · CREATIVE GALLERY &amp; A/B LAB</div>
+        <h2 class="sec-title">200+ Ads Designed &amp; <span class="grad">Shipped In-House.</span></h2>
+        <p class="sec-sub">Editorial static Meta ad creatives paired with structured angle testing: <span class="mono" style="color:var(--gold);">BRIEF → AI CONCEPT → BRAND KIT → TEST → SCALE</span>.</p>
+      </div>
+
+      <div class="filter-row reveal">
+        <div class="filter-pills">
+          <button class="filter-btn active" data-filter="all">All Creatives (8)</button>
+          <button class="filter-btn" data-filter="editorial">Editorial Static (4)</button>
+          <button class="filter-btn" data-filter="ab">A/B Testing &amp; Organic (4)</button>
+        </div>
+        <span class="mono" style="font-size:10.5px;color:var(--text-muted);">Click any card to inspect full size ↗</span>
+      </div>
+
+      <div class="creative-grid" id="creativeGrid">
+        <div class="creative-card reveal" data-cat="editorial" data-lightbox="assets/img/creative_01_sportscar.webp" data-caption="01 // SPORTS CAR FOR WATER — Editorial Lifestyle Hook">
+          <img src="assets/img/creative_01_sportscar.webp" alt="Sports Car For Water" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">01 // SPORTS CAR FOR WATER</div>
+            <div class="sub">Editorial Lifestyle Hook</div>
+          </div>
+        </div>
+        <div class="creative-card reveal d1" data-cat="editorial" data-lightbox="assets/img/creative_02_fleet.webp" data-caption="02 // READY FOR THE FLEET — B2B Rental Operators Angle">
+          <img src="assets/img/creative_02_fleet.webp" alt="Ready For The Fleet" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">02 // READY FOR THE FLEET</div>
+            <div class="sub">B2B Rental Operators Angle</div>
+          </div>
+        </div>
+        <div class="creative-card reveal d2" data-cat="editorial" data-lightbox="assets/img/creative_03_nofuel.webp" data-caption="03 // NO FUEL. NO NOISE. — Problem / Contrast Angle">
+          <img src="assets/img/creative_03_nofuel.webp" alt="No Fuel No Noise" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">03 // NO FUEL. NO NOISE.</div>
+            <div class="sub">Problem / Contrast Angle</div>
+          </div>
+        </div>
+        <div class="creative-card reveal d3" data-cat="editorial" data-lightbox="assets/img/creative_04_gokart.webp" data-caption="04 // GO-KART FEELING — Emotional Thrill Angle">
+          <img src="assets/img/creative_04_gokart.webp" alt="Go-Kart Feeling" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">04 // GO-KART FEELING</div>
+            <div class="sub">Emotional Thrill Angle</div>
+          </div>
+        </div>
+
+        <div class="creative-card tall reveal" data-cat="ab" data-lightbox="assets/img/ab_price_hook.webp" data-caption="ANGLE A // PRICE HOOK ($6,999) — Direct value & affordability test">
+          <img src="assets/img/ab_price_hook.webp" alt="Angle A Price Hook $6,999" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">ANGLE A // PRICE HOOK ($6,999)</div>
+            <div class="sub">Direct value &amp; affordability test</div>
+          </div>
+        </div>
+        <div class="creative-card tall reveal d1" data-cat="ab" data-lightbox="assets/img/ab_trust_hook.webp" data-caption="ANGLE B // TRUST HOOK — Credibility & reassurance test">
+          <img src="assets/img/ab_trust_hook.webp" alt="Angle B Trust Hook" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">ANGLE B // TRUST HOOK</div>
+            <div class="sub">Credibility &amp; reassurance test</div>
+          </div>
+        </div>
+        <div class="creative-card reveal d2" data-cat="ab" data-lightbox="assets/img/organic_positioning.webp" data-caption="ORGANIC // BRAND POSITIONING — Electric. Silent. Addictive.">
+          <img src="assets/img/organic_positioning.webp" alt="Organic Brand Positioning" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">ORGANIC // BRAND POSITIONING</div>
+            <div class="sub">Electric. Silent. Addictive.</div>
+          </div>
+        </div>
+        <div class="creative-card reveal d3" data-cat="ab" data-lightbox="assets/img/organic_specs.webp" data-caption="ORGANIC // QUICK SPECS — Fast buyer qualification card">
+          <img src="assets/img/organic_specs.webp" alt="Organic Quick Specs" loading="lazy" />
+          <div class="creative-meta">
+            <div class="tag">ORGANIC // QUICK SPECS</div>
+            <div class="sub">Fast buyer qualification card</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO ADS (9:16) -->
+  <section id="video">
+    <div class="container">
+      <div class="reveal" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;">
+        <div>
+          <div class="eyebrow cyan">STUDIO BY ADAM · VIDEO ADS (9:16)</div>
+          <h2 class="sec-title">UGC AI Avatar &amp; <span class="grad">SaaS Motion Design</span></h2>
+          <p class="sec-sub">Scroll-stopping vertical ads built for Meta Reels &amp; TikTok—Darija, French, Arabic &amp; English voiceovers.</p>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1R-tLOIF0HIvB7ICn0H53GYLciBGFklrQ" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Full Showreel on Drive ↗</a>
+      </div>
+
+      <div class="reels-grid">
+        <div class="reel-card reveal" data-lightbox="assets/img/video_01_avatar.webp" data-caption="01 // 3D AI AVATAR HOOK — Studio By Adam Video Ads (9:16)">
+          <img src="assets/img/video_01_avatar.webp" alt="3D AI Avatar Hook" loading="lazy" />
+          <div class="reel-overlay">
+            <span class="pill" style="align-self:flex-start;">9:16 REEL</span>
+            <div class="play-ring">▶</div>
+            <div class="reel-label">01 // 3D AI AVATAR HOOK</div>
+          </div>
+        </div>
+        <div class="reel-card reveal d1" data-lightbox="assets/img/video_02_reveal.webp" data-caption="02 // PRODUCT & UI REVEAL — Studio By Adam Video Ads (9:16)">
+          <img src="assets/img/video_02_reveal.webp" alt="Product and UI Reveal" loading="lazy" />
+          <div class="reel-overlay">
+            <span class="pill" style="align-self:flex-start;">9:16 REEL</span>
+            <div class="play-ring">▶</div>
+            <div class="reel-label">02 // PRODUCT &amp; UI REVEAL</div>
+          </div>
+        </div>
+        <div class="reel-card reveal d2" data-lightbox="assets/img/video_03_saas.webp" data-caption="03 // SAAS MOTION UI — Studio By Adam Video Ads (9:16)">
+          <img src="assets/img/video_03_saas.webp" alt="SaaS Motion UI" loading="lazy" />
+          <div class="reel-overlay">
+            <span class="pill" style="align-self:flex-start;">9:16 REEL</span>
+            <div class="play-ring">▶</div>
+            <div class="reel-label">03 // SAAS MOTION UI</div>
+          </div>
+        </div>
+        <div class="reel-card reveal d3" data-lightbox="assets/img/video_04_cta.webp" data-caption="04 // ANIMATED DATA & CTA — Studio By Adam Video Ads (9:16)">
+          <img src="assets/img/video_04_cta.webp" alt="Animated Data & CTA" loading="lazy" />
+          <div class="reel-overlay">
+            <span class="pill" style="align-self:flex-start;">9:16 REEL</span>
+            <div class="play-ring">▶</div>
+            <div class="reel-label">04 // ANIMATED DATA &amp; CTA</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · BRAND STRATEGY & CREATIVE DIRECTION -->
+  <section id="glide">
+    <div class="container">
+      <div class="reveal" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;">
+        <div>
+          <div class="eyebrow">03 · BRAND STRATEGY &amp; CREATIVE DIRECTION</div>
+          <h2 class="sec-title">Rebuilding ACEL Power <span class="grad">Into GLIDE</span></h2>
+          <p class="sec-sub">ACEL POWER (@ACELPOWER) → GLIDE ELECTRIC OUTBOARDS</p>
+        </div>
+        <span class="pill pill-gold">NEW WEBSITE LAUNCHING SOON</span>
+      </div>
+
+      <div class="browser-grid">
+        <div class="browser-mock reveal" data-lightbox="assets/img/glide_homepage.webp" data-caption="glide // homepage-preview — ACEL Power to GLIDE">
+          <div class="browser-bar">
+            <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+            <span style="margin-left:8px;">glide // homepage-preview</span>
+          </div>
+          <img src="assets/img/glide_homepage.webp" alt="GLIDE Homepage Preview" loading="lazy" />
+        </div>
+        <div class="browser-mock reveal d1" data-lightbox="assets/img/glide_outboards.webp" data-caption="glide // e-outboards-series — ACEL Power to GLIDE">
+          <div class="browser-bar">
+            <span class="dot-r"></span><span class="dot-y"></span><span class="dot-g"></span>
+            <span style="margin-left:8px;">glide // e-outboards-series</span>
+          </div>
+          <img src="assets/img/glide_outboards.webp" alt="GLIDE E-Outboards Series Preview" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="trio-grid">
+        <div class="glass-card trio-card reveal">
+          <div class="code">01 // BRAND STRATEGY</div>
+          <p>Led the strategic transition from ACEL Power to GLIDE—redefining brand archetype, voice, and logo direction.</p>
+        </div>
+        <div class="glass-card trio-card reveal d1">
+          <div class="code">02 // WEB &amp; TEAM DIRECTION</div>
+          <p>Identified, briefed, and coordinated the design and web development teams across 25+ website pages.</p>
+        </div>
+        <div class="glass-card trio-card reveal d2">
+          <div class="code">03 // FULL ALIGNMENT</div>
+          <p>Visuals executed by design/dev teams—my role was strategy, creative direction &amp; brand consistency.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 · AUTOMATION & OUTREACH SYSTEMS -->
+  <section id="systems">
+    <div class="container">
+      <div class="reveal" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;">
+        <div>
+          <div class="eyebrow emerald">04 · AUTOMATION &amp; OUTREACH SYSTEMS</div>
+          <h2 class="sec-title">Autonomous Email &amp; <span class="grad">Outreach Infrastructure</span></h2>
+          <p class="sec-sub">Custom-built lead discovery, verified email collection, and automated outreach pipelines designed for consistent daily B2B client acquisition.</p>
+        </div>
+        <span class="pill pill-emerald">ZERO MANUAL PROSPECTING</span>
+      </div>
+
+      <div class="systems-grid">
+        <div class="glass-card system-card reveal">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+            <span class="mono" style="font-size:10.5px;color:var(--cyan);letter-spacing:0.14em;">SYSTEM // 01 · LIVE CRM &amp; OUTREACH BI</span>
+            <a href="https://adamhilia677-sketch.github.io/umi-connect-crm/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:7px 14px;font-size:11.5px;">LIVE DEMO ↗</a>
+          </div>
+          <h3 style="font-size:1.6rem;">Umi Connect — Université Moulay Ismaïl</h3>
+          <p style="color:var(--text-dim);font-size:14.5px;line-height:1.65;">
+            Built a live executive CRM &amp; outreach BI platform managing <strong style="color:var(--text);">1,913 qualified prospects</strong>, <strong style="color:var(--gold-bright);">132 P1 email-ready</strong>, <strong style="color:var(--cyan);">64 named decision-makers</strong>, and <strong style="color:var(--emerald);">572 international GITEX targets</strong> with cross-filtering, wave scheduling &amp; Fiche 360° previews.
+          </p>
+          <div class="crm-preview-wrap" data-lightbox="assets/img/umi_crm_preview.webp" data-caption="Umi Connect — Live Executive CRM & Outreach BI Preview">
+            <img src="assets/img/umi_crm_preview.webp" alt="Umi Connect Live CRM Preview" loading="lazy" />
+          </div>
+          <div class="mono" style="font-size:10.5px;color:var(--text-muted);word-break:break-all;">
+            LIVE: <a href="https://adamhilia677-sketch.github.io/umi-connect-crm/" target="_blank" rel="noopener noreferrer" style="color:var(--cyan);text-decoration:none;">adamhilia677-sketch.github.io/umi-connect-crm/</a>
+          </div>
+        </div>
+
+        <div class="glass-card system-card reveal d1">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+            <span class="mono" style="font-size:10.5px;color:var(--gold);letter-spacing:0.14em;">SYSTEM // 02</span>
+            <span class="pill pill-gold">LEAD ENGINE</span>
+          </div>
+          <h3 style="font-size:1.6rem;">Buzzy Beacon</h3>
+          <p style="color:var(--text-dim);font-size:14.5px;line-height:1.65;">
+            Automated local &amp; B2B prospecting system engineered to find qualified businesses, collect verified contact emails, and run scalable outreach campaigns.
+          </p>
+          <div class="mono" style="font-size:10px;letter-spacing:0.12em;color:var(--emerald);padding:8px 12px;border-radius:10px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.22);">
+            DELIVERABLE: EMAIL GETTING &amp; OUTREACH AUTOMATION
+          </div>
+          <ul class="pillar-list" style="margin-top:4px;">
+            <li>Targeted prospect scraping segmented by niche &amp; opportunity</li>
+            <li>Automated email discovery, validation &amp; deduplication</li>
+            <li>Personalized outreach flows built for deliverability</li>
+            <li>Centralized tracking from cold touch to qualified reply</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pipeline-bar reveal">
+        <div class="pipe-step">
+          <div class="code">01 · SCRAPE</div>
+          <p>Daily Target Discovery</p>
+        </div>
+        <div class="pipe-step">
+          <div class="code">02 · ENRICH</div>
+          <p>Email Extraction &amp; Verify</p>
+        </div>
+        <div class="pipe-step">
+          <div class="code">03 · OUTREACH</div>
+          <p>Automated Multi-Touch</p>
+        </div>
+        <div class="pipe-step">
+          <div class="code">04 · FOLLOW-UP</div>
+          <p>Balanced Cadence → Reply</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 · FOUNDATIONS & TRACK RECORD -->
+  <section id="foundations">
+    <div class="container">
+      <div class="reveal">
+        <div class="eyebrow">05 · FOUNDATIONS &amp; TRACK RECORD</div>
+        <h2 class="sec-title">Earlier Wins &amp; <span class="grad">E-Commerce Execution</span></h2>
+      </div>
+
+      <div class="timeline-grid">
+        <article class="glass-card time-card reveal">
+          <div class="yr">COD NETWORK // MAR–DEC 2023</div>
+          <h3>Affiliate Lead Generation</h3>
+          <div class="mini-stats">
+            <div><b>130</b><span>LEADS</span></div>
+            <div style="width:1px;background:rgba(255,255,255,0.12);"></div>
+            <div><b>65%</b><span>CONFIRMED</span></div>
+          </div>
+          <ul>
+            <li>Selected high-demand products for the Moroccan COD market.</li>
+            <li>Built dedicated landing pages and ran paid traffic campaigns.</li>
+            <li>Managed lead follow-up through final order confirmation.</li>
+          </ul>
+        </article>
+
+        <article class="glass-card time-card reveal d1">
+          <div class="yr">FOUNDER // 2024–2025</div>
+          <h3>Decantelie.ma (0→1 Brand)</h3>
+          <ul>
+            <li>Built and operated a Moroccan online perfume brand end-to-end.</li>
+            <li>Produced Instagram Reels &amp; Stories driving organic &amp; DM sales.</li>
+            <li>Handled packaging, customer conversations &amp; confirmations solo.</li>
+          </ul>
+          <div class="note-box">
+            Hands-on founder proof: turned into the CRO &amp; conversion playbook I deploy for clients today.
+          </div>
+        </article>
+
+        <article class="glass-card time-card reveal d2">
+          <div class="yr">STUDIO BY ADAM // 2026</div>
+          <h3>Productized Services</h3>
+          <ul>
+            <li>Paid Ads Management (Meta, TikTok &amp; Google Ads).</li>
+            <li>Autonomous Daily B2B Lead &amp; Email/WhatsApp Systems.</li>
+            <li>UGC AI Avatar &amp; SaaS Motion Design Video Ads.</li>
+            <li>Fractional Marketing Director (30–90 Day Roadmaps).</li>
+          </ul>
+          <div class="note-box" style="border-left-color:var(--cyan);">
+            + PAID MEDIA: <strong style="color:var(--text);">HUAWEICAMPAIGN (INDIA)</strong>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <div class="cta-panel reveal">
+        <div>
+          <div class="eyebrow">STUDIO BY ADAM</div>
+          <h2 class="sec-title" style="font-size:clamp(2.2rem,4.5vw,3.6rem);">Let’s Architect Your <span class="grad">Growth Engine.</span></h2>
+          <p class="sec-sub">
+            Available for Fractional Marketing Direction, Paid Media (Meta, TikTok, Google), Autonomous B2B Outreach Systems &amp; High-Converting Video Ads.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-tile" href="mailto:adamhilia677@gmail.com" data-copy="adamhilia677@gmail.com">
+              <span class="k">EMAIL</span>
+              <span class="v">adamhilia677@gmail.com</span>
+              <span class="hint">Click to email · Copy ↗</span>
+            </a>
+            <a class="contact-tile" href="https://www.linkedin.com/in/adam-hilia-70679a273" target="_blank" rel="noopener noreferrer">
+              <span class="k">LINKEDIN</span>
+              <span class="v">linkedin.com/in/adam-hilia-70679a273</span>
+              <span class="hint">Open Profile ↗</span>
+            </a>
+            <a class="contact-tile" href="https://wa.me/212645497087" target="_blank" rel="noopener noreferrer" data-copy="+212 645 497 087">
+              <span class="k">WHATSAPP</span>
+              <span class="v">+212 645 497 087</span>
+              <span class="hint">Open Chat ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="cta-portrait">
+          <div class="cta-avatar">
+            <img src="assets/img/adam_portrait.webp" alt="Adam Hilia" />
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:1.85rem;font-weight:700;">Adam Hilia</div>
+            <div class="mono" style="font-size:10.5px;letter-spacing:0.18em;color:var(--gold);margin-top:4px;">FOUNDER · STUDIO BY ADAM · MEKNES</div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <span>ADAM HILIA // STUDIO BY ADAM // SELECTED WORKS 2023–2026</span>
+        <span>PORTFOLIO 2026 · MEKNES, MOROCCO · EN · FR · AR</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image Viewer">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+    <div class="lightbox-inner">
+      <img id="lbImg" src="" alt="" />
+      <div class="lightbox-cap" id="lbCap"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard</div>
+
+  <script>
+    // Progress Bar & Active Nav
+    const progressBar = document.getElementById('progress-bar');
+    const navAnchors = [...document.querySelectorAll('.nav-links a')];
+    const sections = navAnchors.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      progressBar.style.width = pct + '%';
+
+      let cur = sections[0]?.id;
+      for (const s of sections) {
+        if (window.scrollY >= s.offsetTop - 220) cur = s.id;
+      }
+      navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur));
+    }, { passive: true });
+
+    // Mobile Nav Toggle
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navAnchors.forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Mouse Spotlight on Glass Cards
+    document.querySelectorAll('.glass-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
+    });
+
+    // Subtle 3D Tilt on Creative Cards
+    if (window.matchMedia('(pointer:fine)').matches) {
+      document.querySelectorAll('.creative-card').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `perspective(900px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px)`;
+        });
+        card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+      });
+    }
+
+    // Scroll Reveal & Counter Animation
+    const animateCounter = el => {
+      const target = parseFloat(el.dataset.count);
+      const prefix = el.dataset.prefix || '';
+      const suffix = el.dataset.suffix || '';
+      const dec = parseInt(el.dataset.decimals || '0', 10);
+      const dur = 1250;
+      const start = performance.now();
+      const step = now => {
+        const t = Math.min((now - start) / dur, 1);
+        const ease = 1 - Math.pow(1 - t, 3);
+        const v = (target * ease).toFixed(dec);
+        el.textContent = prefix + v + suffix;
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in-view');
+        entry.target.querySelectorAll('[data-count]').forEach(c => {
+          if (!c.dataset.done) { c.dataset.done = '1'; animateCounter(c); }
+        });
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.14 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Wave-vo Case Study Tabs
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    // Creative Gallery Filter
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const f = btn.dataset.filter;
+        document.querySelectorAll('#creativeGrid .creative-card').forEach(card => {
+          card.style.display = (f === 'all' || card.dataset.cat === f) ? '' : 'none';
+        });
+      });
+    });
+
+    // Lightbox with Keyboard Nav
+    const lbItems = [...document.querySelectorAll('[data-lightbox]')];
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCap');
+    let lbIndex = 0;
+
+    const showLb = i => {
+      lbIndex = (i + lbItems.length) % lbItems.length;
+      const el = lbItems[lbIndex];
+      lbImg.src = el.dataset.lightbox;
+      lbCap.textContent = el.dataset.caption || '';
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const closeLb = () => {
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    };
+
+    lbItems.forEach((el, i) => el.addEventListener('click', () => showLb(i)));
+    document.getElementById('lbClose').addEventListener('click', closeLb);
+    document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); showLb(lbIndex - 1); });
+    document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); showLb(lbIndex + 1); });
+    lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+    window.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLb();
+      if (e.key === 'ArrowLeft') showLb(lbIndex - 1);
+      if (e.key === 'ArrowRight') showLb(lbIndex + 1);
+    });
+
+    // Toast + Right-Click/Alt copy helper for contact tiles
+    const toast = document.getElementById('toast');
+    const showToast = msg => {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => toast.classList.remove('show'), 2200);
+    };
+
+    document.querySelectorAll('[data-copy]').forEach(el => {
+      el.addEventListener('click', () => {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(el.dataset.copy).then(() => showToast('Copied: ' + el.dataset.copy)).catch(() => {});
+        }
+      });
+    });
+
+    // Lightweight 60fps Neural Grid Canvas in Hero
+    const canvas = document.getElementById('hero-canvas');
+    if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const ctx = canvas.getContext('2d');
+      let W, H, nodes = [], mouse = { x: -999, y: -999 };
+
+      const resize = () => {
+        W = canvas.width = canvas.offsetWidth;
+        H = canvas.height = canvas.offsetHeight;
+        const count = Math.min(48, Math.max(22, Math.floor(W / 32)));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          c: Math.random() > 0.5 ? '230,194,122' : '56,189,248'
+        }));
+      };
+      resize();
+      window.addEventListener('resize', resize);
+      window.addEventListener('mousemove', e => {
+        const r = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+      }, { passive: true });
+
+      const tick = () => {
+        ctx.clearRect(0, 0, W, H);
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx; a.y += a.vy;
+          if (a.x < 0 || a.x > W) a.vx *= -1;
+          if (a.y < 0 || a.y > H) a.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, 1.6, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${a.c}, 0.65)`;
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const d = Math.hypot(a.x - b.x, a.y - b.y);
+            if (d < 135) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(230,194,122,${0.12 * (1 - d / 135)})`;
+              ctx.lineWidth = 0.7;
+              ctx.stroke();
+            }
+          }
+          const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+          if (dm < 160) {
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(56,189,248,${0.25 * (1 - dm / 160)})`;
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  </script>
+</body>
+</html>
